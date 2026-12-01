@@ -13,29 +13,6 @@
 #include "libft.h"
 #include "get_next_line.h"
 
-void	*ft_memmove(void *dest, const void *src, size_t n)
-{
-	size_t	i;
-
-	i = 0;
-	if (dest == src)
-		return (dest);
-	if (src < dest)
-	{
-		while (n--)
-			*((char *)dest + n) = *((char *)src + n);
-	}
-	else
-	{
-		while (i < n)
-		{
-			*((char *)dest + i) = *((char *)src + i);
-			i++;
-		}
-	}
-	return (dest);
-}
-
 void	*ft_srealloc(void **s, size_t *current_size)
 {
 	void	*new;

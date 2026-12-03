@@ -6,11 +6,12 @@
 /*   By: ngero <ngero@student.codam.nl>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/29 16:32:03 by ngero             #+#    #+#             */
-/*   Updated: 2026/09/29 19:10:10 by ngero            ###   ########.fr       */
+/*   Updated: 2026/12/03 20:38:30 by ngero            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <limits.h>
 
 static int	ft_isspace(int c)
 {
@@ -33,6 +34,11 @@ int	ft_atoi(const char *nptr)
 		nptr++;
 	}
 	while (*nptr >= '0' && *nptr <= '9')
-		total = total * 10 + (*nptr++ - '0');
+	{
+		if (total > ((INT_MAX - (*nptr - '0')) / 10))
+			return (0);
+		total = total * 10 + (*nptr - '0');
+		nptr++;
+	}
 	return (total * sign);
 }

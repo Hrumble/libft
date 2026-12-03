@@ -13,6 +13,9 @@ OBJECTS := $(addprefix ./src/, ft_atoi.o ft_bzero.o ft_calloc.o ft_isalnum.o ft_
 
 all: $(NAME)
 
+debug: CFLAGS += -g3 -fsanitize=address,undefined
+debug: all
+
 $(NAME): $(OBJECTS)
 	ar rcs $(NAME) $(OBJECTS)
 

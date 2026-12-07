@@ -6,17 +6,12 @@
 /*   By: ngero <ngero@student.codam.nl>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/29 16:32:03 by ngero             #+#    #+#             */
-/*   Updated: 2026/12/03 20:38:30 by ngero            ###   ########.fr       */
+/*   Updated: 2026/12/07 17:35:34 by ngero            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <limits.h>
-
-static int	ft_isspace(int c)
-{
-	return (c == ' ' || (c >= '\t' && c <= '\r'));
-}
 
 int	ft_atoi(const char *nptr)
 {

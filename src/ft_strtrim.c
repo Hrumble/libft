@@ -6,20 +6,12 @@
 /*   By: ngero <ngero@student.codam.nl>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/30 10:31:42 by ngero             #+#    #+#             */
-/*   Updated: 2026/09/30 19:15:05 by ngero            ###   ########.fr       */
+/*   Updated: 2026/12/07 17:41:51 by ngero            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdlib.h>
-
-static int	is_in_set(char c, const char *set)
-{
-	while (*set)
-		if (c == *set++)
-			return (1);
-	return (0);
-}
 
 char	*ft_strtrim(const char *s1, const char *set)
 {
@@ -31,9 +23,9 @@ char	*ft_strtrim(const char *s1, const char *set)
 	len = ft_strlen(s1);
 	start = s1;
 	end = s1 + len;
-	while (len && is_in_set(*start, set))
+	while (len && ft_isinstr(*start, set))
 		start++;
-	while (len && end > start && is_in_set(*(end - 1), set))
+	while (len && end > start && ft_isinstr(*(end - 1), set))
 		end--;
 	s = malloc((end - start + 1) * sizeof(char));
 	if (!s)

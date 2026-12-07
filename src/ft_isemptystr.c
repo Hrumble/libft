@@ -6,13 +6,13 @@
 /*   By: ngero <ngero@student.codam.nl>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 21:22:22 by ngero             #+#    #+#             */
-/*   Updated: 2026/12/07 17:34:53 by ngero            ###   ########.fr       */
+/*   Updated: 2026/12/07 17:42:44 by ngero            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_isemptystr(char *s)
+int	ft_isemptystr(const char *s)
 {
 	if (!s)
 		return (0);

@@ -6,16 +6,16 @@
 /*   By: ngero <ngero@student.codam.nl>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:37:48 by ngero             #+#    #+#             */
-/*   Updated: 2026/12/07 17:39:39 by ngero            ###   ########.fr       */
+/*   Updated: 2026/12/07 17:41:29 by ngero            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isinstr(int c, char *buf)
+int	ft_isinstr(int c, const char *str)
 {
-	if (c == '\0')
+	if ((unsigned char)c == '\0')
 		return (1);
-	while (*buf)
-		if (c == *buf++)
+	while (*str)
+		if ((unsigned char)c == *str++)
 			return (1);
 	return (0);
 }

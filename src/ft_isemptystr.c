@@ -6,9 +6,11 @@
 /*   By: ngero <ngero@student.codam.nl>             +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 21:22:22 by ngero             #+#    #+#             */
-/*   Updated: 2026/12/01 21:24:06 by ngero            ###   ########.fr       */
+/*   Updated: 2026/12/07 17:34:53 by ngero            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isemptystr(char *s)
 {
@@ -16,7 +18,7 @@ int	ft_isemptystr(char *s)
 		return (0);
 	while (*s)
 	{
-		if (*s != ' ' && (*s < '\t' || *s > '\r'))
+		if (!ft_isspace(*s))
 			return (0);
 		s++;
 	}
